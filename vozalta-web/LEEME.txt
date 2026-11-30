@@ -1,0 +1,12 @@
+VOZALTA · CÓMO ACTUALIZAR LA WEB
+
+PUBLICAR UN ARTÍCULO NUEVO (2 pasos, desde la web de GitHub)
+1. En el repositorio, abre la carpeta blog/posts y pulsa "Add file > Create new file".
+   Nombre del archivo: mi-articulo.md (solo minúsculas, números y guiones). Copia el modelo de _plantilla.md y escribe tu texto. No pongas el título dentro del texto.
+2. Abre blog/posts.json, pulsa el lápiz (editar) y añade un bloque al principio de la lista:
+   {"slug":"mi-articulo","titulo":"Título del artículo","fecha":"2026-12-05","resumen":"Una o dos frases."},
+   (el slug debe coincidir con el nombre del archivo sin .md; cuida las comas).
+Pulsa "Commit changes". En un minuto aparece publicado.
+
+CAMBIAR EL CORREO DE CONTACTO: busca info@vozalta.es en assets/app.js, contacto.html, aviso-legal.html y privacidad.html.
+DATOS LEGALES: sustituye [DATO PENDIENTE] en aviso-legal.html y privacidad.html.
